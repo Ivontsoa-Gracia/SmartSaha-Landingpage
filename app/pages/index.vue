@@ -1,5 +1,4 @@
 <template>
-  <Header />
   <Hero />
   <section id="about">
     <About />
@@ -14,11 +13,9 @@
     <Team />
   </section>
   <Cta />
-  <Footer />
 </template>
 
 <script setup lang="ts">
-import Header from "~/components/Header.vue";
 import Hero from "~/components/Hero.vue";
 import About from "~/components/About.vue";
 import Service from "~/components/Service.vue";
@@ -27,7 +24,9 @@ import Mrv from "~/components/Mrv.vue";
 import Demo from "~/components/Demo.vue";
 import Team from "~/components/Team.vue";
 import Cta from "~/components/Cta.vue";
-import Footer from "~/components/Footer.vue";
+definePageMeta({
+  layout: "default",
+});
 </script>
 
 <style scoped></style>

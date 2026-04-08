@@ -1,48 +1,47 @@
 <template>
-  <Header />
-  <section class="relative bg-white text-gray-800 py-24 px-4 sm:px-6 lg:px-24">
-    <div class="max-w-7xl mx-auto">
+  <section class="relative bg-[#fafaf9] text-gray-800 py-24 px-4 sm:px-6 lg:px-24">
+    <div class="max-w-7xl mx-auto mt-6">
       <div class="max-w-2xl mb-14">
-        <h1 class="text-4xl sm:text-5xl font-bold text-[#10b481] mb-4">
+        <h2 class="text-2xl sm:text-4xl font-bold mb-4">
           {{ t("contact") }}
-        </h1>
-        <p class="text-gray-600 text-lg">
+        </h2>
+        <p class="content">
           {{ t("subtitle") }}
         </p>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
-        <div class="lg:col-span-2 bg-gray-50 rounded shadow-sm p-8 sm:p-10">
+        <div class="lg:col-span-2 bg-white border boredr-gray-200 rounded-2xl  p-8 sm:p-10">
           <form @submit.prevent="submitForm" class="space-y-6">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label class="text-sm font-medium text-gray-600"
-                  >{{ t("bame") }} *</label
+                <label class="text-sm small-medium text-gray-700"
+                  >{{ t("name") }} *</label
                 >
                 <input
                   v-model="form.name"
                   type="text"
                   required
                   placeholder="Your full name"
-                  class="mt-1 w-full px-4 py-3 rounded bg-gray-50 border border-gray-300 focus:ring-2 focus:ring-[#10b481] focus:border-[#10b481] outline-none transition"
+                  class="w-full px-4 py-2.5 content rounded-lg border text-sm bg-white text-gray-700 border-gray-300 transition focus:outline-none focus:ring-2 focus:ring-[#10b481]/30 focus:border-[#10b481]"
                 />
               </div>
               <div>
-                <label class="text-sm font-medium text-gray-600">{{
+                <label class="text-sm small-medium text-gray-700">{{
                   t("company")
                 }}</label>
                 <input
                   v-model="form.company"
                   type="text"
                   placeholder="Company or organization"
-                  class="mt-1 w-full px-4 py-3 rounded bg-gray-50 border border-gray-300 focus:ring-2 focus:ring-[#10b481] focus:border-[#10b481] outline-none transition"
+                  class="w-full px-4 py-2.5 content rounded-lg border text-sm bg-white text-gray-700 border-gray-300 transition focus:outline-none focus:ring-2 focus:ring-[#10b481]/30 focus:border-[#10b481]"
                 />
               </div>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label class="text-sm font-medium text-gray-600"
+                <label class="text-sm small-medium text-gray-700"
                   >{{ t("email") }} *</label
                 >
                 <input
@@ -50,28 +49,28 @@
                   type="email"
                   required
                   placeholder="you@email.com"
-                  class="mt-1 w-full px-4 py-3 rounded bg-gray-50 border border-gray-300 focus:ring-2 focus:ring-[#10b481] focus:border-[#10b481] outline-none transition"
+                  class="w-full px-4 py-2.5 content rounded-lg border text-sm bg-white text-gray-700 border-gray-300 transition focus:outline-none focus:ring-2 focus:ring-[#10b481]/30 focus:border-[#10b481]"
                 />
               </div>
               <div>
-                <label class="text-sm font-medium text-gray-600">{{
+                <label class="text-sm small-medium text-gray-700">{{
                   t("mobile")
                 }}</label>
                 <input
                   v-model="form.mobile"
                   type="tel"
                   placeholder="+261 xx xxx xx"
-                  class="mt-1 w-full px-4 py-3 rounded bg-gray-50 border border-gray-300 focus:ring-2 focus:ring-[#10b481] focus:border-[#10b481] outline-none transition"
+                  class="w-full px-4 py-2.5 content rounded-lg border text-sm bg-white text-gray-700 border-gray-300 transition focus:outline-none focus:ring-2 focus:ring-[#10b481]/30 focus:border-[#10b481]"
                 />
               </div>
             </div>
 
             <div>
-              <p class="text-sm font-medium text-gray-600 mb-3">
+              <p class="text-sm small-medium text-gray-700 mb-3">
                 {{ t("interest") }}
               </p>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <label class="flex items-center gap-4 text-gray-700">
+                <label class="flex items-center gap-4 content">
                   <input
                     type="checkbox"
                     v-model="form.interests"
@@ -80,7 +79,7 @@
                   />
                   {{ t("invest") }}
                 </label>
-                <label class="flex items-center gap-4 text-gray-700">
+                <label class="flex items-center gap-4 content">
                   <input
                     type="checkbox"
                     v-model="form.interests"
@@ -89,7 +88,7 @@
                   />
                   {{ t("work") }}
                 </label>
-                <label class="flex items-center gap-4 text-gray-700">
+                <label class="flex items-center gap-4 content">
                   <input
                     type="checkbox"
                     v-model="form.interests"
@@ -98,7 +97,7 @@
                   />
                   {{ t("platform") }}
                 </label>
-                <label class="flex items-center gap-4 text-gray-700">
+                <label class="flex items-center gap-4 content">
                   <input
                     type="checkbox"
                     v-model="form.interests"
@@ -111,28 +110,28 @@
             </div>
 
             <div>
-              <label class="text-sm font-medium text-gray-600">
+              <label class="text-sm small-medium text-gray-700">
                 {{ t("message") }}
               </label>
               <textarea
                 v-model="form.comments"
                 rows="5"
                 placeholder="Tell us more about your project or questions"
-                class="mt-1 w-full px-4 py-3 rounded bg-gray-50 border border-gray-300 focus:ring-2 focus:ring-[#10b481] focus:border-[#10b481] outline-none transition resize-none"
+                class="w-full px-4 py-2.5 content rounded-lg border text-sm bg-white text-gray-700 border-gray-300 transition focus:outline-none focus:ring-2 focus:ring-[#10b481]/30 focus:border-[#10b481] resize-none"
               ></textarea>
             </div>
 
             <button
               type="submit"
-              class="inline-flex items-center gap-2 bg-[#10b481] hover:bg-[#0e946f] text-white font-semibold px-8 py-3 rounded transition"
+              class="inline-flex items-center gap-2 btn-primary"
             >
               {{ t("sendMessage") }}
             </button>
           </form>
         </div>
 
-        <div class="flex-1 bg-gray-50 rounded shadow-sm p-8 space-y-8 h-fit">
-          <h3 class="text-xl font-semibold text-gray-800">
+        <div class="flex-1 bg-white border boredr-gray-200 rounded-2xl p-8 space-y-8 h-fit">
+          <h3 class="subtitle">
             {{ t("contactInfo") }}
           </h3>
 
@@ -140,8 +139,8 @@
             <div class="flex gap-4">
               <i class="bxr bx-envelope text-[#10b481] text-xl"></i>
               <div>
-                <p class="font-medium text-gray-700">{{ t("general") }}</p>
-                <p>contact@smartsaha.com</p>
+                <p class="label">{{ t("general") }}</p>
+                <p class="content">contact@smartsaha.com</p>
               </div>
             </div>
 
@@ -149,32 +148,32 @@
               <i class="bx bx-briefcase text-[#10b481] text-xl"></i>
 
               <div>
-                <p class="font-medium text-gray-700">{{ t("sales") }}</p>
-                <p>sales@smartsaha.com</p>
+                <p class="label">{{ t("sales") }}</p>
+                <p class="content">sales@smartsaha.com</p>
               </div>
             </div>
 
             <div class="flex gap-4">
               <i class="bx bx-user text-[#10b481] text-xl"></i>
               <div>
-                <p class="font-medium text-gray-700">{{ t("ceo") }}</p>
-                <p>ceo@smartsaha.com</p>
+                <p class="label">{{ t("ceo") }}</p>
+                <p class="content">ceo@smartsaha.com</p>
               </div>
             </div>
 
             <div class="flex gap-4">
               <i class="bx bxl-whatsapp text-[#10b481] text-xl"></i>
               <div>
-                <p class="font-medium text-gray-700">{{ t("whatsapp") }}</p>
-                <p>+261 34 45 99 60</p>
+                <p class="label">{{ t("whatsapp") }}</p>
+                <p class="content">+261 34 45 99 60</p>
               </div>
             </div>
 
             <div class="flex gap-4">
               <i class="bxr bx-location-alt-2 text-[#10b481] text-xl"></i>
               <div>
-                <p class="font-medium text-gray-700">{{ t("address") }}</p>
-                <p>Antananarivo, Madagascar</p>
+                <p class="label">{{ t("address") }}</p>
+                <p class="content">Antananarivo, Madagascar</p>
               </div>
             </div>
           </div>
@@ -182,7 +181,7 @@
           <div class="border-t border-gray-200 mb-6 mt-6"></div>
 
           <div>
-            <p class="text-sm font-semibold text-gray-700 mb-6">
+            <p class="subtitle mb-6">
               {{ t('followUs') }}
             </p>
 
@@ -190,7 +189,7 @@
               <a
                 href="#"
                 target="_blank"
-                class="w-10 h-10 flex items-center justify-center rounded-full bg-white shadow hover:bg-[#10b481] hover:text-white transition"
+                class="w-10 h-10 flex items-center justify-center rounded-full bg-white border border-gray-200 text-[#10b481] hover:bg-[#10b481] hover:text-white transition"
               >
                 <i class="bx bxl-linkedin text-xl"></i>
               </a>
@@ -198,7 +197,7 @@
               <a
                 href="#"
                 target="_blank"
-                class="w-10 h-10 flex items-center justify-center rounded-full bg-white shadow hover:bg-[#10b481] hover:text-white transition"
+                class="w-10 h-10 flex items-center justify-center rounded-full bg-white border border-gray-200 text-[#10b481] hover:bg-[#10b481] hover:text-white transition"
               >
                 <i class="bx bxl-facebook text-xl"></i>
               </a>
@@ -206,7 +205,7 @@
               <a
                 href="#"
                 target="_blank"
-                class="w-10 h-10 flex items-center justify-center rounded-full bg-white shadow hover:bg-[#10b481] hover:text-white transition"
+                class="w-10 h-10 flex items-center justify-center rounded-full bg-white border border-gray-200 text-[#10b481] hover:bg-[#10b481] hover:text-white transition"
               >
                 <i class="bx bxl-twitter text-xl"></i>
               </a>
@@ -214,7 +213,7 @@
               <a
                 href="#"
                 target="_blank"
-                class="w-10 h-10 flex items-center justify-center rounded-full bg-white shadow hover:bg-[#10b481] hover:text-white transition"
+                class="w-10 h-10 flex items-center justify-center rounded-full bg-white border border-gray-200 text-[#10b481] hover:bg-[#10b481] hover:text-white transition"
               >
                 <i class="bx bxl-instagram text-xl"></i>
               </a>
@@ -224,8 +223,6 @@
       </div>
     </div>
   </section>
-
-  <Footer />
 
   <transition name="toast">
     <div
@@ -249,8 +246,9 @@
 import { ref } from "vue";
 import { useLanguageStore } from "~/stores/language";
 import { translate } from "~/utils/translate";
-import Header from "~/components/Header.vue";
-import Footer from "~/components/Footer.vue";
+definePageMeta({
+  layout: "default",
+});
 
 const languageStore = useLanguageStore();
 const t = (key: string) => {

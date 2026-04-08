@@ -1,44 +1,55 @@
 <template>
   <footer class="bg-[#112830] text-gray-200 py-16 px-6 sm:px-12 lg:px-24">
     <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
-      <div>
-        <NuxtLink to="/" class="flex items-center gap-2 mb-4">
-          <img src="/logo.png" alt="SmartSaha Logo" class="h-10 w-auto" />
-          <span class="text-white font-bold text-lg">SmartSaha</span>
-        </NuxtLink>
-        <p class="text-gray-400 text-sm">
+      <div class="gap-6">
+        <NuxtLink to="/" class="flex items-center gap-4 group">
+            <img
+              src="/logo.png"
+              alt="Logo"
+              class="w-12 h-12 object-contain flex-shrink-0 rounded-xl"
+            />
+
+            <div class="leading-tight">
+              <h1 class="text-xl light-logo font-bold text-gray-700">SmartSaha</h1>
+              <p class="light-sous-logo tracking-wide">
+                {{ t("tagline") }}
+              </p>
+            </div>
+          </NuxtLink>
+        <p class="small text-gray-400 text-sm mt-6">
           {{ t("footerText") }}
         </p>
+
         <div class="flex items-center gap-4 mt-4">
-          <a href="#" class="text-white hover:text-[#10b481] transition">
+          <a href="#" class="text-white light-menu-item hover:text-[#10b481] transition">
             <i class="bx bxl-facebook text-2xl"></i>
           </a>
-          <a href="#" class="text-white hover:text-[#10b481] transition">
+          <a href="#" class="text-white light-menu-item hover:text-[#10b481] transition">
             <i class="bx bxl-linkedin text-2xl"></i>
           </a>
         </div>
       </div>
 
       <div>
-        <h4 class="text-white font-semibold mb-4">{{ t("company") }}</h4>
+        <h4 class="light-subtitle mb-4 border-b border-gray-700 pb-2">{{ t("company") }}</h4>
         <ul class="space-y-2">
           <li>
-            <NuxtLink to="/about" class="hover:text-[#10b481] transition">{{
+            <NuxtLink to="/about" class="light-menu-item hover:text-[#10b481] transition">{{
               t("aboutUs")
             }}</NuxtLink>
           </li>
           <li>
-            <NuxtLink to="/services" class="hover:text-[#10b481] transition">{{
+            <NuxtLink to="/services" class="light-menu-item hover:text-[#10b481] transition">{{
               t("services")
             }}</NuxtLink>
           </li>
           <li>
-            <NuxtLink to="/team" class="hover:text-[#10b481] transition">{{
+            <NuxtLink to="/team" class="light-menu-item hover:text-[#10b481] transition">{{
               t("team")
             }}</NuxtLink>
           </li>
           <li>
-            <NuxtLink to="/contact" class="hover:text-[#10b481] transition">{{
+            <NuxtLink to="/contact" class="light-menu-item hover:text-[#10b481] transition">{{
               t("contact")
             }}</NuxtLink>
           </li>
@@ -46,14 +57,14 @@
       </div>
 
       <div>
-        <h4 class="text-white font-semibold mb-4">{{ t("resources") }}</h4>
+        <h4 class="light-subtitle mb-4 border-b border-gray-700 pb-2">{{ t("resources") }}</h4>
         <ul class="space-y-2">
           <li>
             <a
               href="https://app.smart-saha.com"
               target="_blank"
               rel="noopener noreferrer"
-              class="hover:text-[#10b481] transition"
+              class="light-menu-item hover:text-[#10b481] transition"
             >
               {{ t("precisonAgriculture") }}
             </a>
@@ -63,7 +74,7 @@
               href="https://sales.smart-saha.com"
               target="_blank"
               rel="noopener noreferrer"
-              class="hover:text-[#10b481] transition"
+              class="light-menu-item hover:text-[#10b481] transition"
             >
               {{ t("marketplace") }}
             </a>
@@ -71,7 +82,7 @@
           <li>
             <a
               href="/conditions/privacy-policy-09jg8366r2jn883"
-              class="hover:text-[#10b481] transition"
+              class="light-menu-item hover:text-[#10b481] transition"
               target="_blank"
               rel="noopener noreferrer"
               >{{ t("policy") }}</a
@@ -80,7 +91,7 @@
           <li>
             <a
               href="/conditions/terms-of-use-38kd92j2k3l"
-              class="hover:text-[#10b481] transition"
+              class="light-menu-item hover:text-[#10b481] transition"
               target="_blank"
               rel="noopener noreferrer"
               >{{ t("terms") }}</a
@@ -90,8 +101,8 @@
       </div>
 
       <div>
-        <h4 class="text-white font-semibold mb-4">{{ t("subscribe") }}</h4>
-        <p class="text-gray-400 text-sm mb-4">
+        <h4 class="light-subtitle mb-4 border-b border-gray-700 pb-2">{{ t("subscribe") }}</h4>
+        <p class="text-gray-400 small text-sm mb-4">
           {{ t("subscribeText") }}
         </p>
         <form
@@ -102,7 +113,7 @@
             v-model="email"
             type="email"
             placeholder="Enter your email"
-            class="flex-1 px-4 py-2 rounded-l-md border border-gray-700 bg-[#1a2a32] text-white placeholder-gray-400 outline-none transition"
+            class="flex-1 px-4 py-2 small text-sm rounded-l-md border border-gray-700 bg-[#fff]/5 text-white placeholder-gray-400 outline-none transition"
             required
           />
 
@@ -117,7 +128,7 @@
     </div>
 
     <div
-      class="mt-12 border-t border-gray-700 pt-6 text-center text-gray-500 text-sm"
+      class="mt-12 border-t border-gray-700 pt-6 text-center text-gray-400 small text-sm"
     >
       &copy; {{ new Date().getFullYear() }} {{ t("copyright") }}
     </div>

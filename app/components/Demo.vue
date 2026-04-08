@@ -7,7 +7,7 @@
     >
       <div class="w-full md:w-1/2" data-aos="fade-up">
         <div
-          class="relative w-full h-full min-h-[380px] rounded shadow-xl overflow-hidden"
+          class="relative w-full h-full min-h-[380px] rounded-2xl shadow-xl overflow-hidden"
         >
           <iframe
             class="absolute inset-0 w-full h-full"
@@ -20,20 +20,18 @@
       </div>
 
       <div class="flex-1 w-full md:w-1/2 flex flex-col">
-        <p class="text-gray-700 mb-6 leading-relaxed" data-aos="fade-up"></p>
+        <!-- <p class="text-gray-700 mb-6 leading-relaxed" data-aos="fade-up"></p> -->
 
-        <div class="flex flex-col px-2 sm:px-4">
-          <h2
-            class="uppercase text-sm tracking-widest text-[#10b481] font-medium"
-          >
+        <div class="flex flex-col px-2 sm:px-4 mb-3">
+          <h2 class="uppercase text-sm small tracking-widest text-[#10b481]">
             {{ t("mrvHighlights") }}
           </h2>
-          <h1
-            class="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-800 leading-tight mb-6"
+          <h2
+            class="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight mb-3"
           >
             {{ t("mrvAsk") }}
-          </h1>
-          <p class="text-gray-500">
+          </h2>
+          <p class="content">
             {{ t("mrvRes") }}
           </p>
         </div>
@@ -52,7 +50,7 @@
                 ></i>
               </div>
               <p
-                class="text-gray-600 leading-relaxed group-hover:tex-[#10b481]"
+                class="small-medium text-gray-700 text-sm leading-relaxed group-hover:tex-[#10b481]"
               >
                 {{ t("mrvRes1") }}
               </p>
@@ -70,7 +68,7 @@
                 ></i>
               </div>
               <p
-                class="text-gray-600 leading-relaxed group-hover:tex-[#10b481]"
+                class="small-medium text-gray-700 text-sm leading-relaxed group-hover:tex-[#10b481]"
               >
                 {{ t("mrvRes2") }}
               </p>
@@ -88,7 +86,7 @@
                 ></i>
               </div>
               <p
-                class="text-gray-600 leading-relaxed group-hover:tex-[#10b481]"
+                class="small-medium text-gray-700 text-sm leading-relaxed group-hover:tex-[#10b481]"
               >
                 {{ t("mrvRes3") }}
               </p>
@@ -106,7 +104,7 @@
                 ></i>
               </div>
               <p
-                class="text-gray-600 leading-relaxed group-hover:tex-[#10b481]"
+                class="small-medium text-gray-700 text-sm leading-relaxed group-hover:tex-[#10b481]"
               >
                 {{ t("mrvRes4") }}
               </p>
@@ -124,7 +122,7 @@
                 ></i>
               </div>
               <p
-                class="text-gray-600 leading-relaxed group-hover:tex-[#10b481]"
+                class="small-medium text-gray-700 text-sm leading-relaxed group-hover:tex-[#10b481]"
               >
                 {{ t("mrvRes5") }}
               </p>

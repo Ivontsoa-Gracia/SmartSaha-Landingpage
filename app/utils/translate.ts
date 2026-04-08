@@ -225,7 +225,8 @@ export const translate = {
     sales: "Sales",
     ceo: "CEO",
     whatsapp: "WhatsApp",
-    address: "Address"
+    address: "Address",
+    tagline: "Nurture data. Harvest impact"
   },
 
   fr: {
@@ -234,12 +235,463 @@ export const translate = {
     team: "Équipe",
     contact: "Contactez-nous",
     getStarted: "Commencer",
+    followUs: "Suivez-nous sur",
+
+    titleHero: "FAÇONNER L’AVENIR DE L’AGRICULTURE",
+    accrocheHero: "Une agriculture intelligente pour un avenir résilient.",
+    heroText:
+      "SmartSaha permet aux petits exploitants agricoles de prospérer grâce à l’IA, aux prévisions météo et aux données géospatiales.",
+
+    marketplace: "Marketplace SmartSaha",
+    marketplaceText:
+      "Connecter les agriculteurs aux marchés pour une croissance équitable.",
+
+    joinUs: "Rejoignez-nous",
+
+    precisonAgriculture: "Agriculture de précision",
+    precisionText:
+      "Optimisez les rendements grâce à des outils agricoles intelligents.",
+
+    evaluation: "Suivi & Évaluation",
+    evolutionText: "Suivez et analysez les performances en temps réel.",
+
+    explore: "Explorer",
+    learnMore: "En savoir plus",
+
+    aboutUs: "À propos",
+    aboutTitle: "Révolutionner l’agriculture avec SmartSaha",
+    aboutText:
+      "SmartSaha est une plateforme digitale qui aide les agriculteurs à améliorer leurs rendements et accéder aux marchés.",
+
+    aboutObject: "Petits exploitants agricoles",
+    objectText:
+      "Pilier de l’économie africaine et source principale d’alimentation.",
+
+    aboutProblem: "Le problème",
+    problemText:
+      "Les agriculteurs font face à des conditions climatiques instables et un accès limité aux marchés.",
+
+    aboutSolution: "Solution",
+    solutionText:
+      "Nous connectons les agriculteurs aux acteurs du marché avec des outils intelligents.",
+
+    ourService: "Autonomiser les agriculteurs",
+    serviceText:
+      "Découvrez comment SmartSaha transforme l’agriculture.",
+
+    servicePaText:
+      "Utilisation de capteurs et d’analyses pour optimiser les cultures.",
+
+    agribusiness: "Outils Agribusiness",
+    agriText:
+      "Des outils digitaux pour développer les activités agricoles.",
+
+    mrv: "Système M.R.V",
+    mrvText:
+      "Suivi, reporting et vérification pour une agriculture durable.",
+
+    paTitle: "Améliorer la production avec la technologie",
+    paText:
+      "Produire plus avec moins de ressources.",
+    paDesc:
+      "Utilisez l’IA et les données pour surveiller et optimiser les cultures.",
+
+    paBenefTitle:
+      "L’agriculture de précision donne le contrôle aux agriculteurs.",
+    paBenef1: "Contrôlez vos champs",
+    paBenef2: "Anticipez et réussissez",
+    paBenef3: "Fonctionnalités complètes",
+
+    mrvTitle: "Mesure, Reporting et Vérification",
+    mrvSectionText:
+      "Transformez les données en décisions intelligentes.",
+
+    dataCollection: "Collecte de données",
+    dataText:
+      "Outil simple pour collecter les données.",
+
+    dashboard: "Tableau de bord",
+    dashboardText:
+      "Facile à comprendre et efficace.",
+
+    database: "Base de données",
+    databaseText:
+      "Stockage sécurisé avec Postgres.",
+
+    analysis: "Analyse spatiale",
+    analysisText:
+      "Analyse géospatiale avancée.",
+
+    protection: "Protection des données",
+    protectionText:
+      "Espace sécurisé pour vos données.",
+
+    subbscription: "Abonnements",
+    subbscriptionText:
+      "Formules gratuites et payantes.",
+
+    mrvHighlights: "POINTS CLÉS MRV",
+    mrvAsk: "Comment ça marche ?",
+    mrvRes:
+      "Système complet de la collecte à l’analyse.",
+
+    mrvRes1: "Collecte via application mobile",
+    mrvRes2: "Analyse automatique",
+    mrvRes3: "Dashboard clair",
+    mrvRes4: "Rapports exportables",
+    mrvRes5: "Accès sécurisé",
+
+    teamTitle: "Notre équipe",
+    teamJob1: "Data Scientist",
+    teamJobDesc1: "Expert en données agricoles.",
+    teamJob2: "Stratégiste",
+    teamJobDesc2: "Expert en solutions digitales.",
+    teamJob3: "Expert chaîne de valeur",
+    teamJobDesc3: "Développement durable.",
+    teamJob4: "Ingénieur logiciel",
+    teamJobDesc4: "Développement de plateformes.",
+
+    ctaTitle: "Prêt à transformer votre ferme ?",
+    ctaText:
+      "Rejoignez les agriculteurs utilisant SmartSaha.",
+
+    footerText:
+      "Solutions intelligentes pour une agriculture durable.",
+
+    company: "Entreprise",
+    resources: "Ressources",
+    subscribe: "S’abonner",
+    subscribeText:
+      "Recevez les dernières actualités.",
+
+    copyright: "SmartSaha. Tous droits réservés.",
+    policy: "Politique de confidentialité",
+    terms: "Conditions d’utilisation",
+
+    title: "Politique de confidentialité",
+    intro:
+      "Nous respectons votre vie privée et protégeons vos données.",
+
+    section1_title: "1. Données collectées",
+    section1_text: "Nous collectons les données nécessaires.",
+    section1_list: [
+      "Informations personnelles",
+      "Données d’utilisation",
+      "Données techniques",
+      "Données de communication",
+    ],
+
+    section2_title: "2. Utilisation",
+    section2_text: "Les données servent à améliorer nos services.",
+    section2_list: [
+      "Fournir les services",
+      "Communication",
+      "Analyse",
+      "Sécurité",
+      "Respect des lois",
+    ],
+
+    section3_title: "3. Partage",
+    section3_text: "Nous ne vendons pas vos données.",
+    section3_list: [
+      "Partenaires",
+      "Obligations légales",
+      "Sécurité",
+    ],
+
+    section4_title: "4. Sécurité",
+    section4_text: "Protection des données.",
+
+    section5_title: "5. Vos droits",
+    section5_text: "Accès et suppression des données.",
+    contact_email: "smartsaapp@gmail.com",
+
+    section6_title: "6. Cookies",
+    section6_text: "Utilisation pour améliorer l’expérience.",
+
+    section7_title: "7. Modifications",
+    section7_text: "Peut être mis à jour.",
+
+    section8_title: "8. Contact",
+    section8_text: "Contactez-nous.",
+
+    termstitle: "Conditions d’utilisation",
+    termsintro: "En utilisant SmartSaha, vous acceptez les conditions.",
+
+    termssection1_title: "1. Acceptation",
+    termssection1_text: "Vous acceptez les conditions.",
+
+    termssection2_title: "2. Responsabilités",
+    termssection2_list: [
+      "Infos correctes",
+      "Usage légal",
+      "Respect",
+      "Sécurité",
+    ],
+
+    termssection3_title: "3. Utilisation",
+    termssection3_text: "Outils d’analyse.",
+
+    termssection4_title: "4. Propriété",
+    termssection4_text: "Contenu protégé.",
+
+    termssection5_title: "5. Responsabilité",
+    termssection5_text: "Non responsable des décisions.",
+
+    termssection6_title: "6. Garantie",
+    termssection6_text: "Sans garantie.",
+
+    termssection7_title: "7. Modifications",
+    termssection7_text: "Modifiable.",
+
+    termssection8_title: "8. Loi",
+    termssection8_text: "Selon la loi.",
+
+    termssection9_title: "9. Contact",
+    termssection9_text: "Contactez-nous.",
+    termscontact_email: "smartsaapp@gmail.com",
+
+    subtitle: "Contactez l’équipe SmartSaha.",
+
+    name: "Nom",
+    email: "Email",
+    mobile: "Téléphone",
+    interest: "Intéressé par",
+    invest: "Investir",
+    work: "Collaborer",
+    platform: "Tester la plateforme",
+    tailor: "Service personnalisé",
+    message: "Message",
+    sendMessage: "Envoyer",
+    contactInfo: "Contact",
+    general: "Général",
+    sales: "Commercial",
+    ceo: "CEO",
+    whatsapp: "WhatsApp",
+    address: "Adresse",
+    tagline: "Valorisez les données, récoltez l’impact",
   },
+
   mg: {
     about: "Momba anay",
-    services: "Serivisy",
+    services: "Tolotra",
     team: "Ekipa",
     contact: "Mifandraisa aminay",
-    getStarted: "Manomboka",
+    getStarted: "Hanomboka",
+    followUs: "Araho izahay",
+
+    titleHero: "MANANGANA NY HO AVIN’NY FAMBOLENA",
+    accrocheHero: "Fambolena marani-tsaina ho avy maharitra.",
+    heroText:
+      "SmartSaha dia manampy ny tantsaha amin’ny alalan’ny teknolojia sy AI.",
+
+    marketplace: "Tsena SmartSaha",
+    marketplaceText:
+      "Mampifandray ny tantsaha amin’ny tsena.",
+
+    joinUs: "Midira miaraka aminay",
+
+    precisonAgriculture: "Fambolena marani-tsaina",
+    precisionText:
+      "Manatsara ny vokatra sy mampihena ny fatiantoka.",
+
+    evaluation: "Fanaraha-maso",
+    evolutionText: "Araho ny vokatra amin’ny fotoana tena izy.",
+
+    explore: "Hijery",
+    learnMore: "Hahafantatra bebe kokoa",
+
+    aboutUs: "Momba anay",
+    aboutTitle: "Fanavaozana ny fambolena",
+    aboutText:
+      "SmartSaha dia sehatra nomerika ho an’ny tantsaha.",
+
+    aboutObject: "Tantsaha madinika",
+    objectText:
+      "Fototry ny toekarena.",
+
+    aboutProblem: "Olana",
+    problemText:
+      "Toetr’andro miovaova sy tsena sarotra.",
+
+    aboutSolution: "Vahaolana",
+    solutionText:
+      "Mampifandray tantsaha sy tsena.",
+
+    ourService: "Fanohanana tantsaha",
+    serviceText:
+      "Fanavaozana amin’ny alalan’ny teknolojia.",
+
+    servicePaText:
+      "Fampiasana fitaovana sy data.",
+
+    agribusiness: "Fitaovana Agribusiness",
+    agriText:
+      "Fitaovana nomerika ho an’ny orinasa.",
+
+    mrv: "Rafitra MRV",
+    mrvText:
+      "Fanaraha-maso sy tatitra.",
+
+    paTitle: "Fanatsarana ny vokatra",
+    paText:
+      "Mamokatra bebe kokoa.",
+    paDesc:
+      "Fampiasana AI sy data.",
+
+    paBenefTitle:
+      "Fambolena marani-tsaina.",
+    paBenef1: "Mifehy ny saha",
+    paBenef2: "Maminavina",
+    paBenef3: "Feno",
+
+    mrvTitle: "Fanaraha-maso",
+    mrvSectionText:
+      "Fanapahan-kevitra tsara kokoa.",
+
+    dataCollection: "Fanangonana data",
+    dataText:
+      "Fitaovana mora ampiasaina.",
+
+    dashboard: "Dashboard",
+    dashboardText:
+      "Mazava sy mora.",
+
+    database: "Tahiry",
+    databaseText:
+      "Voaaro tsara.",
+
+    analysis: "Fandinihana",
+    analysisText:
+      "Geospatial analysis.",
+
+    protection: "Fiarovana data",
+    protectionText:
+      "Voaaro.",
+
+    subbscription: "Fisoratana",
+    subbscriptionText:
+      "Maimaimpoana sy misy vidiny.",
+
+    mrvHighlights: "ZAVA-DEHIBE MRV",
+    mrvAsk: "Ahoana ny fiasany?",
+    mrvRes:
+      "Rafitra feno.",
+
+    mrvRes1: "App mobile",
+    mrvRes2: "AI analysis",
+    mrvRes3: "Dashboard",
+    mrvRes4: "Rapport",
+    mrvRes5: "Access sécurisé",
+
+    teamTitle: "Ekipa",
+    teamJob1: "Data Scientist",
+    teamJobDesc1: "Manampahaizana.",
+    teamJob2: "Strategist",
+    teamJobDesc2: "Teknolojia.",
+    teamJob3: "Expert",
+    teamJobDesc3: "Fampandrosoana.",
+    teamJob4: "Ingénieur",
+    teamJobDesc4: "Platform.",
+
+    ctaTitle: "Vonona hanova?",
+    ctaText:
+      "Midira amin’i SmartSaha.",
+
+    footerText:
+      "Teknolojia ho an’ny fambolena.",
+
+    company: "Orinasa",
+    resources: "Loharano",
+    subscribe: "Hisoratra",
+    subscribeText:
+      "Mahazoa vaovao.",
+
+    copyright: "SmartSaha. Zo rehetra voatahiry.",
+    policy: "Politika",
+    terms: "Fepetra",
+
+    title: "Politika fiarovana",
+    intro:
+      "Miaro ny angonao izahay.",
+
+    section1_title: "1. Angona",
+    section1_text: "Angona angonina.",
+    section1_list: ["Personal", "Usage", "Tech", "Communication"],
+
+    section2_title: "2. Fampiasana",
+    section2_text: "Ampiasaina hanatsarana.",
+    section2_list: ["Service", "Communication", "Analyse", "Sécurité", "Lalàna"],
+
+    section3_title: "3. Fizarana",
+    section3_text: "Tsy amidy.",
+    section3_list: ["Partners", "Lalàna", "Sécurité"],
+
+    section4_title: "4. Fiarovana",
+    section4_text: "Voaaro.",
+
+    section5_title: "5. Zo",
+    section5_text: "Afaka manova.",
+    contact_email: "smartsaapp@gmail.com",
+
+    section6_title: "6. Cookies",
+    section6_text: "Fanatsarana UX.",
+
+    section7_title: "7. Fanovana",
+    section7_text: "Mety hiova.",
+
+    section8_title: "8. Contact",
+    section8_text: "Mifandraisa.",
+
+    termstitle: "Fepetra",
+    termsintro: "Manaiky ianao.",
+
+    termssection1_title: "1. Fanekena",
+    termssection1_text: "Manaiky.",
+
+    termssection2_title: "2. Adidy",
+    termssection2_list: ["Marina", "Ara-dalàna", "Fanajana", "Tsy manimba"],
+
+    termssection3_title: "3. Fampiasana",
+    termssection3_text: "Fitaovana.",
+
+    termssection4_title: "4. Zo",
+    termssection4_text: "Voaaro.",
+
+    termssection5_title: "5. Andraikitra",
+    termssection5_text: "Tsy tompon’andraikitra.",
+
+    termssection6_title: "6. Garantie",
+    termssection6_text: "Tsy misy garantie.",
+
+    termssection7_title: "7. Fanovana",
+    termssection7_text: "Mety hiova.",
+
+    termssection8_title: "8. Lalàna",
+    termssection8_text: "Araka ny lalàna.",
+
+    termssection9_title: "9. Contact",
+    termssection9_text: "Mifandraisa.",
+    termscontact_email: "smartsaapp@gmail.com",
+
+    subtitle: "Mifandraisa aminay.",
+
+    name: "Anarana",
+    email: "Email",
+    mobile: "Finday",
+    interest: "Liana amin’ny",
+    invest: "Hampiasa vola",
+    work: "Hiara-hiasa",
+    platform: "Hanandrana",
+    tailor: "Service manokana",
+    message: "Hafatra",
+    sendMessage: "Alefa",
+    contactInfo: "Fifandraisana",
+    general: "Ankapobeny",
+    sales: "Varotra",
+    ceo: "CEO",
+    whatsapp: "WhatsApp",
+    address: "Adiresy",
+    tagline: "Angona tsara, vokatra tsara",
   },
 };

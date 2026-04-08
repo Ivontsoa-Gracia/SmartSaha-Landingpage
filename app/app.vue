@@ -6,30 +6,34 @@
 
 <script setup lang="ts">
 useHead({
-  title: "SmartSaha - Precision Agriculture Solutions",
-  titleTemplate: "%s | SmartSaha",
-  htmlAttrs: { lang: "en" },
-  meta: [
-    // Meta général
-    { name: "description", content: "SmartSaha offers innovative solutions in precision agriculture and agroclimatology, connecting farmers, cooperatives, and stakeholders with cutting-edge technology." },
-    { name: "keywords", content: "SmartSaha, precision agriculture, agroclimatology, farmers, cooperatives, agricultural solutions, technology" },
-    { name: "robots", content: "index, follow" },
-    { name: "viewport", content: "width=device-width, initial-scale=1" },
+  title: "SmartSaha",
+titleTemplate: "%s | SmartSaha",
+htmlAttrs: { lang: "en" },
 
-    // Open Graph
-    { property: "og:title", content: "SmartSaha - Precision Agriculture Solutions" },
-    { property: "og:description", content: "Innovative solutions connecting farmers and cooperatives with modern agricultural technologies." },
+meta: [
+  {
+    name: "description",
+    content: "SmartSaha is a digital platform transforming agriculture through smart technology, data-driven insights, and innovative tools designed to empower farmers, cooperatives, and agribusinesses."
+  },
+  {
+    name: "keywords",
+    content: "SmartSaha, agriculture, agritech, digital agriculture, smart farming, data agriculture, farmers, cooperatives, Madagascar agriculture, innovation"
+  },
+  { name: "robots", content: "index, follow" },
+  { name: "viewport", content: "width=device-width, initial-scale=1" },
+
+
+    { property: "og:title", content: "SmartSaha" },
+    { property: "og:description", content: "SmartSaha is a digital platform transforming agriculture through smart technology, data-driven insights, and innovative tools designed to empower farmers, cooperatives, and agribusinesses." },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.smart-saha.com" },
     { property: "og:image", content: "/og-image.png" },
 
-    // Twitter Cards
     { name: "twitter:card", content: "summary_large_image" },
-    { name: "twitter:title", content: "SmartSaha - Precision Agriculture Solutions" },
-    { name: "twitter:description", content: "Innovative solutions connecting farmers and cooperatives with modern agricultural technologies." },
+    { name: "twitter:title", content: "SmartSaha" },
+    { name: "twitter:description", content: "SmartSaha is a digital platform transforming agriculture through smart technology, data-driven insights, and innovative tools designed to empower farmers, cooperatives, and agribusinesses." },
     { name: "twitter:image", content: "/og-image.png" },
 
-    // Structured hints
     { name: "author", content: "SmartSaha Team" },
     { name: "publisher", content: "SmartSaha" }
   ],

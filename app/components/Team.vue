@@ -6,7 +6,7 @@
       <h2 class="text-xl sm:text-2xl lg:text-3xl font-bold text-[#112830]">
         {{ t("teamTitle") }}
       </h2>
-      <div class="w-16 h-1 bg-accent mx-auto mt-6 rounded-full"></div>
+      <div class="w-16 h-1 bg-accent mx-auto mt-4 rounded-full"></div>
 
       <div class="flex justify-center mt-4">
         <div class="w-48 h-[3px] bg-[#10b481]"></div>
@@ -19,7 +19,7 @@
         class="flex gap-6 overflow-x-auto scroll-smooth px-2 sm:grid sm:grid-cols-2 lg:grid-cols-4 sm:gap-8 sm:overflow-visible"
       >
         <div
-          class="group relative bg-white min-w-[280px] rounded overflow-hidden shadow-md hover:shadow-xl transition-all duration-300"
+          class="group relative bg-white min-w-[280px] rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300"
           data-aos="fade-up"
         >
           <div class="relative h-64 overflow-hidden">
@@ -30,7 +30,7 @@
             />
 
             <div
-              class="absolute inset-0 bg-gradient-to-t from-[#000]/90 via-[#000]/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center"
+              class="absolute inset-0 bg-gradient-to-t from-[#112830]/90 via-[#112830]/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center"
             >
               <div
                 class="flex gap-4 mb-6 translate-y-6 group-hover:translate-y-0 transition-all duration-300"
@@ -53,20 +53,18 @@
           </div>
 
           <div class="p-6 text-center">
-            <h3 class="text-lg font-semibold text-[#112830]">
-              Michel Raherimenanantsoa
-            </h3>
-            <p class="text-sm text-[#10b481] font-medium mt-1">
+            <h3 class="subtitle">Michel Raherimenanantsoa</h3>
+            <p class="text-sm small-medium text-[#10b481] font-medium mt-1">
               {{ t("teamJob1") }}
             </p>
-            <p class="text-gray-600 text-sm mt-3 leading-relaxed">
+            <p class="content text-sm mt-3 leading-relaxed">
               {{ t("teamJobDesc1") }}
             </p>
           </div>
         </div>
 
         <div
-          class="group relative bg-white min-w-[280px] rounded overflow-hidden shadow-md hover:shadow-xl transition-all duration-300"
+          class="group relative bg-white min-w-[280px] rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300"
           data-aos="fade-up"
         >
           <div class="relative h-64 overflow-hidden">
@@ -77,7 +75,7 @@
             />
 
             <div
-              class="absolute inset-0 bg-gradient-to-t from-[#000]/90 via-[#000]/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center"
+              class="absolute inset-0 bg-gradient-to-t from-[#112830]/90 via-[#112830]/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center"
             >
               <div
                 class="flex gap-4 mb-6 translate-y-6 group-hover:translate-y-0 transition-all duration-300"
@@ -100,20 +98,18 @@
           </div>
 
           <div class="p-6 text-center">
-            <h3 class="text-lg font-semibold text-[#112830]">
-              Fitahiana Rahetimazava
-            </h3>
-            <p class="text-sm text-[#10b481] font-medium mt-1">
+            <h3 class="subtitle">Fitahiana Rahetimazava</h3>
+            <p class="text-sm small-medium text-[#10b481] font-medium mt-1">
               {{ t("teamJob2") }}
             </p>
-            <p class="text-gray-600 text-sm mt-3 leading-relaxed">
+            <p class="content text-sm mt-3 leading-relaxed">
               {{ t("teamJobDesc2") }}
             </p>
           </div>
         </div>
 
         <div
-          class="group relative bg-white min-w-[280px] rounded overflow-hidden shadow-md hover:shadow-xl transition-all duration-300"
+          class="group relative bg-white min-w-[280px] rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300"
           data-aos="fade-up"
         >
           <div class="relative h-64 overflow-hidden">
@@ -124,7 +120,7 @@
             />
 
             <div
-              class="absolute inset-0 bg-gradient-to-t from-[#000]/90 via-[#000]/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center"
+              class="absolute inset-0 bg-gradient-to-t from-[#112830]/90 via-[#112830]/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center"
             >
               <div
                 class="flex gap-4 mb-6 translate-y-6 group-hover:translate-y-0 transition-all duration-300"
@@ -147,20 +143,18 @@
           </div>
 
           <div class="p-6 text-center">
-            <h3 class="text-lg font-semibold text-[#112830]">
-              Hasina Andriatsitohaina
-            </h3>
-            <p class="text-sm text-[#10b481] font-medium mt-1">
+            <h3 class="subtitle">Hasina Andriatsitohaina</h3>
+            <p class="text-sm small-medium text-[#10b481] font-medium mt-1">
               {{ t("teamJob3") }}
             </p>
-            <p class="text-gray-600 text-sm mt-3 leading-relaxed">
+            <p class="content text-sm mt-3 leading-relaxed">
               {{ t("teamJobDesc3") }}
             </p>
           </div>
         </div>
 
         <div
-          class="group relative bg-white min-w-[280px] rounded overflow-hidden shadow-md hover:shadow-xl transition-all duration-300"
+          class="group relative bg-white min-w-[280px] rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300"
           data-aos="fade-up"
         >
           <div class="relative h-64 overflow-hidden">
@@ -171,7 +165,7 @@
             />
 
             <div
-              class="absolute inset-0 bg-gradient-to-t from-[#000]/90 via-[#000]/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center"
+              class="absolute inset-0 bg-gradient-to-t from-[#112830]/90 via-[#112830]/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center"
             >
               <div
                 class="flex gap-4 mb-6 translate-y-6 group-hover:translate-y-0 transition-all duration-300"
@@ -194,13 +188,11 @@
           </div>
 
           <div class="p-6 text-center">
-            <h3 class="text-lg font-semibold text-[#112830]">
-              Rindra Ranaivosoa
-            </h3>
-            <p class="text-sm text-[#10b481] font-medium mt-1">
+            <h3 class="subtitle">Rindra Ranaivosoa</h3>
+            <p class="text-sm small-medium text-[#10b481] font-medium mt-1">
               {{ t("teamJob4") }}
             </p>
-            <p class="text-gray-600 text-sm mt-3 leading-relaxed">
+            <p class="content text-sm mt-3 leading-relaxed">
               {{ t("teamJobDesc4") }}
             </p>
           </div>
