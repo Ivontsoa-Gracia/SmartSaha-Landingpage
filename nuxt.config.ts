@@ -22,10 +22,10 @@ export default defineNuxtConfig({
     gzip: true,
     autoI18n: true,
     siteUrl: 'https://www.smart-saha.com',
-    urls: [
-      '/',
-      '/'
-    ],
+    // urls: [
+    //   '/',
+    //   '/'
+    // ],
     defaults: {
       changefreq: 'weekly',
       priority: 0.7,
